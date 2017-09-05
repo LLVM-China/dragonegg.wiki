@@ -95,10 +95,10 @@ $ file build/gcc/build/gengtype
 gengtype: ELF 64-bit LSB executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, for GNU/Linux 2.6.32, BuildID[sha1]=86d53d2a304ec1cf737b4050e393d2a53a4cae17, not stripped
 ```
 
-switch to dragonegg directory, then auto-generated [gt-cache-4.6.inc](https://github.com/xiangzhai/dragonegg/blob/gcc-6_3-branch/include/dragonegg/gt-cache-4.6.inc), for example:
+switch to dragonegg directory, then auto-generated [gt-cache-4.6.inc](https://github.com/LLVM-China/dragonegg/blob/gcc-6_3-branch/include/dragonegg/gt-cache-4.6.inc), for example:
 
 ```
-$ make gt-cache.inc GCC_BUILD_DIR=/home/xiangzhai/gcc-4.6.0/build
+$ make gt-cache.inc GCC_BUILD_DIR=/home/LLVM-China/gcc-4.6.0/build
 ```
 
 ### Fedora 25
